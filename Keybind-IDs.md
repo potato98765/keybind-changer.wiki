@@ -1,4 +1,4 @@
-# Minecraft Keybinds IDs!
+# Minecraft Keybinds IDs
 
 ### Movement: key.categories.movement
 * **Jump/Fly:** key.jump
